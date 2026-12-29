@@ -1,10 +1,9 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { ArrowDown, Download, Github, Linkedin, Mail, Phone, Sparkles } from "lucide-react";
+import { ArrowDown, Download, Github, Linkedin, Mail, Phone } from "lucide-react";
 import { Button } from "@/components/ui/Button";
 import Image from "next/image";
-import Link from "next/link";
 
 export function Hero() {
 
@@ -40,25 +39,12 @@ export function Hero() {
                         transition={{ duration: 0.5, delay: 0.15 }}
                         className="flex flex-col gap-3"
                     >
-                        <p className="text-xs font-medium text-[#86868b] uppercase tracking-[0.12em]">
-                            How would you like to explore?
-                        </p>
                         <div className="flex flex-col sm:flex-row sm:flex-wrap sm:items-center gap-3">
                             <a href="#about" className="w-full sm:w-auto">
                                 <Button size="lg" className="gap-2 w-full sm:w-auto justify-center">
                                     Browse the portfolio <ArrowDown size={16} />
                                 </Button>
                             </a>
-                            <Link href="/chat" className="w-full sm:w-auto">
-                                <Button
-                                    size="lg"
-                                    variant="secondary"
-                                    className="gap-2 w-full sm:w-auto justify-center"
-                                >
-                                    <Sparkles size={14} className="text-[#0071e3]" />
-                                    Ask the AI Assistant
-                                </Button>
-                            </Link>
                             <a href="/resume.pdf" target="_blank" rel="noopener noreferrer" download className="w-full sm:w-auto">
                                 <Button variant="outline" size="lg" className="gap-2 w-full sm:w-auto justify-center">
                                     <Download size={14} />
@@ -109,30 +95,6 @@ export function Hero() {
                             />
                         </div>
 
-                        {/* AI Assistant Floating Badge */}
-                        <Link href="/chat">
-                            <motion.div 
-                                initial={{ opacity: 0, scale: 0.8, y: 10 }}
-                                animate={{ opacity: 1, scale: 1, y: 0 }}
-                                transition={{ duration: 0.6, delay: 0.8, type: "spring", bounce: 0.4 }}
-                                className="absolute -top-2 -right-4 sm:-top-4 sm:-right-8 lg:-top-6 lg:-right-10 flex flex-col items-end gap-1.5 group cursor-pointer z-10"
-                            >
-                                {/* Speech Bubble */}
-                                <div className="relative bg-white rounded-2xl rounded-br-[4px] px-3 py-2 sm:px-4 sm:py-2.5 shadow-[0_8px_30px_rgb(0,0,0,0.12)] ring-1 ring-[#e8e8ed] transition-transform duration-300 group-hover:-translate-y-1">
-                                    <div className="flex items-center gap-1.5">
-                                        <Sparkles size={14} className="text-[#0071e3] animate-pulse" />
-                                        <span className="text-[11px] sm:text-xs font-semibold text-[#1d1d1f] whitespace-nowrap">
-                                            Ask the AI Assistant
-                                        </span>
-                                    </div>
-                                </div>
-                                
-                                {/* Avatar */}
-                                <div className="relative w-14 h-14 sm:w-16 sm:h-16 lg:w-20 lg:h-20 rounded-full border-4 border-white shadow-[0_8px_30px_rgb(0,0,0,0.12)] overflow-hidden bg-[#e8e8ed] mr-1 transition-transform duration-300 group-hover:scale-105">
-                                    <Image src="/ai-avatar.png" alt="AI Consultant" fill className="object-cover" />
-                                </div>
-                            </motion.div>
-                        </Link>
                     </div>
                 </motion.div>
             </div>

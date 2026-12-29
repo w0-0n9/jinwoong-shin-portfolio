@@ -28,11 +28,20 @@ export const careerData: CareerItem[] = [
         description: "Shipping enterprise GenAI across cloud and on-premises stacks — leading multi-agent platforms and large-scale analytics pipelines for LG Electronics in the U.S.",
         projects: [
             {
+                name: "Private AI Platform on AWS (Semiconductor R&D)",
+                achievements: [
+                    "Part of the AX Lab team designing and building a private, air-gapped AI platform on AWS Seoul for a semiconductor engineering R&D organization — no public exposure and no model-provider egress — covering model serving, an AI gateway, guardrails, chat and coding-agent access, and enterprise RAG.",
+                    "Served DeepSeek-V4.1-Flash with vLLM on EKS behind a LiteLLM gateway (per-employee keys and limits, team usage, audit and request tracing, inline guardrails and PII masking); validated under a 60-minute load test of 150 concurrent sessions and 29K+ requests.",
+                    "Authored the RAG engine end to end — Docling structure-aware ingestion, OpenSearch retrieval with cross-encoder reranking, source-permission filtering on every search, and MCP/REST knowledge search for chat and coding agents — answering in English, Chinese, and Korean from a single prompt template."
+                ]
+            },
+            {
                 name: "HLBMA On-Premises AI Platform (Business Development PoC)",
                 achievements: [
                     "Dispatched on-site to HLBMA (Hyundai–LG Energy Solution Battery Manufacturing America, an EV battery plant joint venture) to build a fully on-premises GenAI platform in a data-restricted manufacturing environment, and presented a commercialization proposal to extend the PoC into a productized enterprise AI offering.",
                     "Stood up a 2-node NVIDIA GB10 GPU cluster from bare metal — root-caused a firmware defect throttling the 200G RoCE interconnect (13.5 → 196 Gb/s aggregate, 192 Gb/s NCCL-verified) — serving DeepSeek-V4 and Qwen3.5-122B via vLLM cross-node tensor parallelism with FP8 KV cache.",
-                    "Built a citation-grounded RAG engine — Docling structure-aware chunking, Contextual Retrieval, bge-m3 hybrid dense+sparse embeddings, OpenSearch (HNSW + rank_features), RRF fusion + cross-encoder reranking — achieving 99% (113/114) on an automated table-consistency evaluation suite, with the LLM layer provider-switchable between Amazon Bedrock and local vLLM."
+                    "Built a citation-grounded RAG engine — Docling structure-aware chunking, Contextual Retrieval, bge-m3 hybrid dense+sparse embeddings, OpenSearch (HNSW + rank_features), RRF fusion + cross-encoder reranking — achieving 99% (113/114) on an automated table-consistency evaluation suite, with the LLM layer provider-switchable between Amazon Bedrock and local vLLM.",
+                    "Built two quality-analysis apps on the same cluster — a low-voltage cell QC dashboard (cell-level NG reports from microscope/SEM/CT images and OCV trends, lot-level funnel and foreign-material analysis) and a weld NG review tool (in pre-deployment validation) — cutting a weekly two-day analysis-deck process to about one hour (as reported by the plant team)."
                 ]
             },
             {
@@ -52,7 +61,7 @@ export const careerData: CareerItem[] = [
                 ]
             }
         ],
-        techStack: ["Python", "SQL", "Vertex AI", "Cloud Composer", "BigQuery", "vLLM", "OpenSearch", "NVIDIA GB10", "Apple Silicon", "Ollama", "MLX", "Gemma 4", "AWS Connect", "Salesforce Agentforce", "RAG", "Multi-agent"]
+        techStack: ["Python", "SQL", "Vertex AI", "Cloud Composer", "BigQuery", "vLLM", "OpenSearch", "NVIDIA GB10", "Apple Silicon", "Ollama", "MLX", "Gemma 4", "AWS EKS", "LiteLLM", "AWS Connect", "Salesforce Agentforce", "RAG", "Multi-agent"]
     },
     {
         id: "samsung-sds",

@@ -39,7 +39,7 @@ export function About() {
                             At <span className="text-[#1d1d1f] font-medium">LG CNS America</span> I move between <span className="text-[#1d1d1f] font-medium">cloud and on-premises</span> stacks, picking the right tool for the actual constraint — data residency, latency, or cost. Lately I&apos;ve been deep in evaluating locally-served SLMs against frontier cloud models and shipping the ones that genuinely hold up.
                         </p>
                         <p>
-                            <span className="text-[#1d1d1f] font-medium">Next chapter:</span> I&apos;m an incoming Online MSCS student at <span className="text-[#1d1d1f] font-medium">Georgia Tech</span> (Fall 2026), specializing in <span className="text-[#1d1d1f] font-medium">AI and Robotics</span> — formalizing a long-standing interest in physical-world AI alongside the language-model work I do today.
+                            <span className="text-[#1d1d1f] font-medium">Next chapter:</span> I&apos;m an Online MSCS student at <span className="text-[#1d1d1f] font-medium">Georgia Tech</span> (started Fall 2026), specializing in <span className="text-[#1d1d1f] font-medium">AI and Robotics</span> — formalizing a long-standing interest in physical-world AI alongside the language-model work I do today.
                         </p>
                         <p>
                             Outside of work I build things for fun. Most recently <a href="https://www.olin.bike/" target="_blank" rel="noopener noreferrer" className="text-[#0071e3] hover:underline font-medium">olin.bike</a> — a multi-language Stripe-backed booking site I shipped solo for a Tour de France 2026 cycling experience.

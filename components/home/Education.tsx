@@ -5,7 +5,7 @@ import { motion } from "framer-motion";
 import { FileText } from "lucide-react";
 import Image from "next/image";
 import { Carousel } from "@/components/ui/Carousel";
-import { PdfViewerModal, PdfViewerInfo } from "@/components/chatbot/PdfViewerModal";
+import { PdfViewerModal, PdfViewerInfo } from "@/components/ui/PdfViewerModal";
 
 interface School {
     id: string;
@@ -14,7 +14,7 @@ interface School {
     program?: string;
     period: string;
     gpa?: string;
-    incoming?: boolean;
+    current?: boolean;
     logo: string;
     pdf?: {
         src: string;
@@ -30,8 +30,8 @@ const schools: School[] = [
         name: "Georgia Institute of Technology",
         degree: "M.S. in Computer Science",
         program: "Online Master of Science in Computer Science (OMSCS), College of Computing",
-        period: "Incoming · Fall 2026",
-        incoming: true,
+        period: "Aug 2026 – Present",
+        current: true,
         logo: "/companies/georgia-tech.png",
         pdf: {
             src: "/admission-offer.pdf",
@@ -116,13 +116,13 @@ function SchoolCard({ school, onOpenPdf }: { school: School; onOpenPdf: () => vo
                 />
             </div>
 
-            {school.incoming && (
+            {school.current && (
                 <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-[#0071e3]/10 text-[#0071e3] text-xs font-semibold tracking-[0.04em] mb-3">
                     <span className="relative flex h-1.5 w-1.5">
                         <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#0071e3] opacity-60"></span>
                         <span className="relative inline-flex rounded-full h-1.5 w-1.5 bg-[#0071e3]"></span>
                     </span>
-                    Incoming
+                    In progress
                 </span>
             )}
 

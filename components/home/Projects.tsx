@@ -49,8 +49,8 @@ const projects = [
     },
     {
         title: "This Portfolio Site",
-        description: "The site you're on. Built solo as a meta-project: Next.js 16 (App Router, RSC, static export) + Apple-inspired light design system, custom cursor, Carousel/snap-scroll patterns. The flagship feature is an Obsidian-style AI Assistant — a force-directed knowledge graph (react-force-graph-2d) wired to Vertex AI Gemini 2.5 Flash with structured JSON output. The model returns relevant graph nodes + document file IDs that auto-render PDF cards inline. Hosted on Firebase (Hosting + Cloud Functions).",
-        tags: ["Next.js 16", "Tailwind v4", "Vertex AI", "Knowledge Graph", "react-force-graph-2d", "Firebase", "Framer Motion"],
+        description: "The site you're on. Built solo as a meta-project: Next.js 16 (App Router, RSC, static export) + Apple-inspired light design system, custom cursor, Carousel/snap-scroll patterns. Includes a bilingual (EN / KO) blog and in-page PDF viewers for the resume, diploma, and admission letter. Hosted on Firebase Hosting.",
+        tags: ["Next.js 16", "Tailwind v4", "TypeScript", "Firebase", "Framer Motion"],
         links: {
             demo: "https://jinwoong-shin-portfolio.web.app",
             github: "https://github.com/w0-0n9/jinwoong-shin-portfolio",

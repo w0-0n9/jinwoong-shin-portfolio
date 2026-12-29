@@ -6,9 +6,9 @@ import { Carousel } from "@/components/ui/Carousel";
 
 const projects = [
     {
-        title: "Return Reason Analysis AX",
-        description: "Owned an LLM-powered pipeline summarizing and classifying 230K+ annual return records across LG Electronics' Home Depot and LG.com (DTC) channels. Orchestrated by Cloud Composer + Vertex AI batch inference, contributing to a ~2% return-rate reduction (~$1.6M estimated annual savings). Migrated from Gemini 2.5 Flash to a locally-hosted Gemma 4 SLM on Apple Silicon (Ollama / MLX) with 91% accuracy parity.",
-        tags: ["Vertex AI", "Cloud Composer", "Gemma 4", "Apple Silicon", "Ollama", "MLX", "Embeddings"],
+        title: "Return Reason Analysis AI",
+        description: "Owned end-to-end an AI service classifying 365K+ LG Electronics product returns (about $311M over 23 months) into 80+ reason codes at 86% accuracy, contributing to a ~2% return-rate reduction (about $1.6M in annual savings). Orchestrated by Cloud Composer + Vertex AI batch inference, extended to LG.com direct-to-consumer returns with a 5-agent agentic AI system that drafts executive reports.",
+        tags: ["Vertex AI", "Cloud Composer", "BigQuery", "Agentic AI", "Gemma 4", "Ollama", "MLX"],
         image: "/projects/lg-return-analysis.png",
         imageClassName: "bg-white p-4",
         imageFit: "contain" as const,
@@ -18,7 +18,7 @@ const projects = [
         },
     },
     {
-        title: "Contact Center AX Platform",
+        title: "Contact Center AI Platform",
         description: "Architected an enterprise contact center AI platform deployed across 23 agents handling 800+ daily customer interactions (~11K monthly calls), integrating AWS Connect STT with Salesforce Agentforce — deployed in 2 months, 150% faster than industry baseline. Designed an Adaptive RAG (ReAct-based modular) multi-agent architecture spanning Web, iMessage, and WhatsApp, backed by a Bynder DAM → GCS → Salesforce Data Cloud knowledge pipeline (2,082 docs, 12.4GB) secured by the Salesforce Trust Layer.",
         tags: ["AWS Connect", "Salesforce Agentforce", "Adaptive RAG", "Multi-Agent", "Salesforce Data Cloud", "Trust Layer"],
         image: "/projects/agentforce.jpg",
@@ -49,8 +49,8 @@ const projects = [
     },
     {
         title: "This Portfolio Site",
-        description: "The site you're on. Built solo as a meta-project: Next.js 16 (App Router, RSC, static export) + Apple-inspired light design system, custom cursor, Carousel/snap-scroll patterns. The flagship feature is an Obsidian-style AI Assistant — a force-directed knowledge graph (react-force-graph-2d) wired to Vertex AI Gemini 2.5 Flash with structured JSON output. The model returns relevant graph nodes + document file IDs that auto-render PDF cards inline. Hosted on Firebase (Hosting + Cloud Functions).",
-        tags: ["Next.js 16", "Tailwind v4", "Vertex AI", "Knowledge Graph", "react-force-graph-2d", "Firebase", "Framer Motion"],
+        description: "The site you're on. Built solo as a meta-project: Next.js 16 (App Router, RSC, static export) + Apple-inspired light design system, custom cursor, Carousel/snap-scroll patterns. Includes a bilingual (EN / KO) blog and in-page PDF viewers for the resume, diploma, and admission letter. Hosted on Firebase Hosting.",
+        tags: ["Next.js 16", "Tailwind v4", "TypeScript", "Firebase", "Framer Motion"],
         links: {
             demo: "https://jinwoong-shin-portfolio.web.app",
             github: "https://github.com/w0-0n9/jinwoong-shin-portfolio",

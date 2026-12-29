@@ -12,7 +12,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     const staticPages: MetadataRoute.Sitemap = [
         { url: `${BASE}/`, lastModified: latest, changeFrequency: "monthly", priority: 1.0 },
         { url: `${BASE}/blog`, lastModified: latest, changeFrequency: "weekly", priority: 0.8 },
-        { url: `${BASE}/chat`, lastModified: latest, changeFrequency: "monthly", priority: 0.6 },
     ];
 
     const posts: MetadataRoute.Sitemap = blogPosts.map((p) => ({

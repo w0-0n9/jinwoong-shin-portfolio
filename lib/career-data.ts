@@ -1,6 +1,7 @@
 
 export interface CareerProject {
     name: string;
+    period?: string;
     achievements: string[];
 }
 
@@ -25,40 +26,54 @@ export const careerData: CareerItem[] = [
         company: "LG CNS America, Inc.",
         period: "Jun 2024 – Present",
         location: "New Jersey, United States",
-        description: "Shipping enterprise GenAI across cloud and on-premises stacks — leading multi-agent platforms and large-scale analytics pipelines for LG Electronics in the U.S.",
+        description: "Architecting enterprise AI solutions end-to-end — from on-site requirements and AI transformation roadmaps to private LLM platforms on AWS and on-prem GPUs — for U.S. clients in semiconductors, EV battery manufacturing, and consumer electronics.",
         projects: [
             {
-                name: "HLBMA On-Premises AI Platform (Business Development PoC)",
+                name: "Private AI Platform Project (U.S. Semiconductor Company)",
+                period: "Oct 2026 – Dec 2026",
                 achievements: [
-                    "Dispatched on-site to HLBMA (Hyundai–LG Energy Solution Battery Manufacturing America, an EV battery plant joint venture) to build a fully on-premises GenAI platform in a data-restricted manufacturing environment, and presented a commercialization proposal to extend the PoC into a productized enterprise AI offering.",
-                    "Stood up a 2-node NVIDIA GB10 GPU cluster from bare metal — root-caused a firmware defect throttling the 200G RoCE interconnect (13.5 → 196 Gb/s aggregate, 192 Gb/s NCCL-verified) — serving DeepSeek-V4 and Qwen3.5-122B via vLLM cross-node tensor parallelism with FP8 KV cache.",
-                    "Built a citation-grounded RAG engine — Docling structure-aware chunking, Contextual Retrieval, bge-m3 hybrid dense+sparse embeddings, OpenSearch (HNSW + rank_features), RRF fusion + cross-encoder reranking — achieving 99% (113/114) on an automated table-consistency evaluation suite, with the LLM layer provider-switchable between Amazon Bedrock and local vLLM."
+                    "Co-architected and built a private, air-gapped AI platform on AWS for an R&D organization as 1 of 2 AI engineers — no public exposure and no model-provider egress — covering model serving, an AI gateway, guardrails, chat and coding-agent access, and enterprise RAG.",
+                    "Served DeepSeek-V4.1-Flash with vLLM on EKS behind a LiteLLM gateway (per-employee keys and limits, usage tracking, audit and request tracing, inline guardrails and PII masking); held 150 concurrent sessions for 60 minutes with 0 errors across 35K requests.",
+                    "Owned the permission-aware RAG engine — Docling structure-aware ingestion, OpenSearch retrieval with cross-encoder reranking, source-permission filtering on every search, and MCP/REST knowledge search for chat and coding agents — reaching 98.6% answer accuracy with zero permission leaks across 180 access checks on the customer's evaluation set."
                 ]
             },
             {
-                name: "Return Reason Analysis AX Project",
+                name: "On-Premises AI Platform Project (U.S. EV Battery Manufacturer)",
+                period: "Jul 2026 – Sep 2026",
                 achievements: [
-                    "Owned end-to-end design and delivery of an LLM-powered pipeline summarizing and classifying 230K+ annual return records across LG Electronics' retail (The Home Depot) and direct-to-consumer (LG.com) channels in the U.S., replacing manual review with automated GenAI workflows that contributed to a ~2% reduction in overall return rate (~$1.6M estimated annual savings, 2025 vs. 2024).",
-                    "Engineered an end-to-end pipeline orchestrated by Cloud Composer (managed Airflow on GKE), integrating heterogeneous sources (OLAP, enterprise data lake, retail partner crawler) via SQL into automated Vertex AI batch inference with LLM summarization and embedding-driven classification.",
-                    "Led on-premises migration from Gemini 2.5 Flash to a locally-hosted SLM on Apple Silicon (Mac Studio), benchmarking Gemma 4 vs Qwen 3.5 across Ollama and MLX serving frameworks; selected Gemma 4 with 91% accuracy parity to the cloud baseline, reducing cloud spend and strengthening data residency."
+                    "Worked on-site at a U.S. EV battery plant to scope and build a fully on-premises AI platform for a data-restricted manufacturing environment.",
+                    "Stood up a 10-node NVIDIA GB10 GPU cluster from bare metal — root-caused a firmware defect throttling the 200G RoCE interconnect for a 14.5× speedup (13.5 → 196 Gb/s) — and served GLM and Qwen via vLLM cross-node tensor parallelism.",
+                    "Built multimodal-LLM quality-analysis apps that read inspection images (microscope, SEM, CT) — a cell QC dashboard and a weld NG review tool — cutting a weekly two-day QC report to about one hour.",
+                    "Architected the next-phase AI platform on an 8× NVIDIA B300 server, which the customer purchased."
                 ]
             },
             {
-                name: "Contact Center AX Project",
+                name: "Return Reason Analysis AI Project (LG Electronics USA)",
+                period: "Jan 2025 – Jun 2026",
                 achievements: [
-                    "Led architecture and delivery of an enterprise contact center AI platform deployed across 23 agents handling 800+ daily customer interactions (~11K monthly calls), integrating real-time call transcription (AWS Connect STT) with Salesforce Agentforce; deployed in 2 months — 150% faster than industry baseline.",
+                    "Owned end-to-end an AI service classifying 365K+ product returns from The Home Depot channel (about $311M over 23 months) into 80+ reason codes at 86% accuracy, contributing to a ~2% reduction in return rate — about $1.6M in annual savings.",
+                    "Engineered the pipeline on Cloud Composer (managed Airflow on GKE), integrating OLAP, an enterprise data lake, and a retail partner crawler via SQL into automated Vertex AI batch inference with LLM summarization and classification.",
+                    "Extended the service to LG.com direct-to-consumer returns and built a 5-agent agentic AI system that drafts executive reports from the return data.",
+                    "Led an on-premises migration from Gemini 2.5 Flash to a locally-hosted SLM on Apple Silicon (Mac Studio), benchmarking Gemma 4 vs Qwen 3.5 across Ollama and MLX; selected Gemma 4 at 91% accuracy parity with the cloud baseline."
+                ]
+            },
+            {
+                name: "Contact Center AI Project (LG Electronics USA)",
+                period: "Oct 2024 – Dec 2024",
+                achievements: [
+                    "Led architecture and delivery of an enterprise contact center AI platform for 23 agents handling 800+ daily customer interactions (~11K monthly calls), integrating real-time call transcription (AWS Connect STT) with Salesforce Agentforce; deployed in 2 months — 150% faster than industry baseline.",
                     "Designed an Adaptive RAG (ReAct-based modular) multi-agent architecture for call/email assistants, automating summarization, sentiment analysis, and reply recommendations across Web, iMessage, and WhatsApp.",
                     "Architected a knowledge ingestion pipeline (Bynder DAM → GCS → Salesforce Data Cloud) processing 2,082 documents (12.4GB) with chunking/embedding/vectorizing, secured by Salesforce Trust Layer."
                 ]
             }
         ],
-        techStack: ["Python", "SQL", "Vertex AI", "Cloud Composer", "BigQuery", "vLLM", "OpenSearch", "NVIDIA GB10", "Apple Silicon", "Ollama", "MLX", "Gemma 4", "AWS Connect", "Salesforce Agentforce", "RAG", "Multi-agent"]
+        techStack: ["Python", "SQL", "Vertex AI", "Cloud Composer", "BigQuery", "vLLM", "OpenSearch", "NVIDIA GB10", "Apple Silicon", "Ollama", "MLX", "Gemma 4", "AWS EKS", "LiteLLM", "Multimodal LLM", "Agentic AI", "AWS Connect", "Salesforce Agentforce", "RAG", "Multi-agent"]
     },
     {
         id: "samsung-sds",
         logo: "/companies/samsung-sds.png",
         role: "Software Engineer Intern",
-        company: "Samsung SDS",
+        company: "Samsung SDS Co., Ltd.",
         period: "Jun 2023 – Aug 2023",
         location: "Seoul, South Korea",
         description: "Built Salesforce CRM automations and prototyped AI-assisted features for Sales Cloud, focusing on streamlining day-to-day workflows for CRM administrators.",

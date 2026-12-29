@@ -53,8 +53,7 @@ export const careerData: CareerItem[] = [
                 achievements: [
                     "Owned end-to-end an AI service classifying 365K+ product returns from The Home Depot channel (about $311M over 23 months) into 80+ reason codes at 86% accuracy, contributing to a ~2% reduction in return rate — about $1.6M in annual savings.",
                     "Engineered the pipeline on Cloud Composer (managed Airflow on GKE), integrating OLAP, an enterprise data lake, and a retail partner crawler via SQL into automated Vertex AI batch inference with LLM summarization and classification.",
-                    "Extended the service to LG.com direct-to-consumer returns and built a 5-agent agentic AI system that drafts executive reports from the return data.",
-                    "Led an on-premises migration from Gemini 2.5 Flash to a locally-hosted SLM on Apple Silicon (Mac Studio), benchmarking Gemma 4 vs Qwen 3.5 across Ollama and MLX; selected Gemma 4 at 91% accuracy parity with the cloud baseline."
+                    "Extended the service to LG.com direct-to-consumer returns and built a 5-agent agentic AI system that drafts executive reports from the return data."
                 ]
             },
             {
@@ -67,7 +66,7 @@ export const careerData: CareerItem[] = [
                 ]
             }
         ],
-        techStack: ["Python", "SQL", "Vertex AI", "Cloud Composer", "BigQuery", "vLLM", "OpenSearch", "NVIDIA GB10", "Apple Silicon", "Ollama", "MLX", "Gemma 4", "AWS EKS", "LiteLLM", "Multimodal LLM", "Agentic AI", "AWS Connect", "Salesforce Agentforce", "RAG", "Multi-agent"]
+        techStack: ["Python", "SQL", "Vertex AI", "Cloud Composer", "BigQuery", "vLLM", "OpenSearch", "NVIDIA GB10", "Ollama", "MLX", "AWS EKS", "LiteLLM", "Multimodal LLM", "Agentic AI", "AWS Connect", "Salesforce Agentforce", "RAG", "Multi-agent"]
     },
     {
         id: "samsung-sds",

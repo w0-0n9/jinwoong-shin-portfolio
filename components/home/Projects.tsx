@@ -8,7 +8,7 @@ const projects = [
     {
         title: "Return Reason Analysis AI",
         description: "Owned end-to-end an AI service classifying 365K+ LG Electronics product returns (about $311M over 23 months) into 80+ reason codes at 86% accuracy, contributing to a ~2% return-rate reduction (about $1.6M in annual savings). Orchestrated by Cloud Composer + Vertex AI batch inference, extended to LG.com direct-to-consumer returns with a 5-agent agentic AI system that drafts executive reports.",
-        tags: ["Vertex AI", "Cloud Composer", "BigQuery", "Agentic AI", "Gemma 4", "Ollama", "MLX"],
+        tags: ["Vertex AI", "Cloud Composer", "BigQuery", "Agentic AI", "Embeddings"],
         image: "/projects/lg-return-analysis.png",
         imageClassName: "bg-white p-4",
         imageFit: "contain" as const,

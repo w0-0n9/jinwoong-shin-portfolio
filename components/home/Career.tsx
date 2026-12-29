@@ -78,10 +78,17 @@ export default function Career() {
                                     <div className="space-y-5 md:space-y-7 mb-5 md:mb-6">
                                         {item.projects.map((project, pIdx) => (
                                             <div key={pIdx}>
-                                                <h4 className="text-[13px] md:text-sm font-semibold text-[#1d1d1f] mb-2.5 md:mb-3 flex items-center gap-2 tracking-tight">
-                                                    <span className="h-px w-5 bg-[#0071e3]" />
-                                                    {project.name}
-                                                </h4>
+                                                <div className="mb-2.5 md:mb-3 flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-1 sm:gap-3">
+                                                    <h4 className="text-[13px] md:text-sm font-semibold text-[#1d1d1f] flex items-center gap-2 tracking-tight">
+                                                        <span className="h-px w-5 bg-[#0071e3] flex-shrink-0" />
+                                                        {project.name}
+                                                    </h4>
+                                                    {project.period && (
+                                                        <span className="text-xs text-[#86868b] pl-7 sm:pl-0 whitespace-nowrap">
+                                                            {project.period}
+                                                        </span>
+                                                    )}
+                                                </div>
                                                 <ul className="space-y-2 md:space-y-2.5">
                                                     {project.achievements.map((achievement, i) => (
                                                         <li key={i} className="flex items-start gap-2.5 md:gap-3">
